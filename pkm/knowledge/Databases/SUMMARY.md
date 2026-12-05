@@ -4,7 +4,7 @@ Map of the Databases category in the knowledge section.
 
 ## Current note count
 
-10 notes.
+11 notes.
 
 ## Category map
 

@@ -52,6 +52,7 @@ DOCUMENTATION-STANDARDS.md.
 
 - acid-properties — database transaction guarantees
 - codds-12-rules — the twelve relational tests
+- connection-pooling — reusing open database connections across requests
 - database-transactions — units of work that commit or roll back
 - entity-relationship-modeling — diagram-based database design
 - indexing-basics — fast lookup structures

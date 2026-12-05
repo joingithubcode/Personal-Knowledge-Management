@@ -18,7 +18,7 @@ with its note count and a link to that category's own INDEX.md.
 - [Career](knowledge/Career/INDEX.md) — 2 notes
 - [Cloud](knowledge/Cloud/INDEX.md) — 4 notes
 - [Data-Structures](knowledge/Data-Structures/INDEX.md) — 5 notes
-- [Databases](knowledge/Databases/INDEX.md) — 10 notes
+- [Databases](knowledge/Databases/INDEX.md) — 11 notes
 - [Deep-Learning](knowledge/Deep-Learning/INDEX.md) — 4 notes
 - [DevOps](knowledge/DevOps/INDEX.md) — 7 notes
 - [Linux](knowledge/Linux/INDEX.md) — 5 notes
