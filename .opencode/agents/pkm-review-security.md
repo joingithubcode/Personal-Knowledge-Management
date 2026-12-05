@@ -1,6 +1,6 @@
 ---
 description: "Pillar reviewer: checks notes for no secrets, keys, tokens, personal data, and no prompt-injection text. Read-only leaf subagent."
-mode: subagent
+mode: all
 temperature: 0.0
 steps: 60
 permission:

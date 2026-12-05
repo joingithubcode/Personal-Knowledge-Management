@@ -1,6 +1,6 @@
 ---
 description: "Pillar reviewer: checks notes for complete frontmatter, valid status, resolving links, and valid markdown. Read-only leaf subagent."
-mode: subagent
+mode: all
 temperature: 0.0
 steps: 60
 permission:

@@ -1,6 +1,6 @@
 ---
 description: "Pillar reviewer: checks notes for clear summary, no invented facts/sources/numbers, and unknowns properly marked. Read-only leaf subagent."
-mode: subagent
+mode: all
 temperature: 0.0
 steps: 60
 permission:

@@ -1,6 +1,6 @@
 ---
 description: "Pillar reviewer: checks notes for correct folder placement, atomicity, duplicates, and registration in category INDEX.md and SUMMARY.md. Read-only leaf subagent."
-mode: subagent
+mode: all
 temperature: 0.0
 steps: 60
 permission:
