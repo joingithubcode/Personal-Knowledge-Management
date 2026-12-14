@@ -28,7 +28,7 @@ Navigation is added as notes appear:
 
 - New notes are registered in INDEX.md.
 - Notable notes are linked from this file.
-- Cross-category links follow LINKING-STANDARDS.md.
+- Cross-category links follow STANDARDS.md.
 
 ## Maintenance notes
 

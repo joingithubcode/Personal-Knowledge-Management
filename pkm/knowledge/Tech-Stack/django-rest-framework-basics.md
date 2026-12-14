@@ -27,10 +27,10 @@ Django.
 
 Django REST Framework is a library that extends Django with API-specific
 tools: serializers, viewsets, routers, authentication and permission classes.
-It turns Django models and views into JSON APIs while keeping the conventions
-of the underlying framework. Which components are available and how they are
-configured depends on the release; version-specific detail is not verified in
-this note.
+It turns Django models and views into web APIs (JSON for clients, plus a
+browsable HTML renderer) while keeping the conventions of the underlying
+framework. Which components are available and how they are configured depends
+on the release; version-specific detail is not verified in this note.
 
 ## Main Notes
 
@@ -41,20 +41,23 @@ this note.
 - Authentication classes identify the caller; permission classes decide
   whether that caller may perform an action. Identification and authorization
   are separate concerns.
-- Several authentication schemes are supported, including session-based and
-  token-based options; the available schemes and their defaults are
-  version-dependent and unknown here.
+- Built-in authentication classes are `BasicAuthentication`,
+  `TokenAuthentication`, `SessionAuthentication` and
+  `RemoteUserAuthentication`; defaults are set with
+  `DEFAULT_AUTHENTICATION_CLASSES`.
 - Pagination, filtering and throttling are provided as configurable
   components instead of application-specific code.
-- A browsable API and schema generation are developer conveniences; their
-  exact capabilities are not verified here.
+- The browsable API gives human-friendly HTML output for each resource, with
+  forms for POST, PUT and DELETE, produced by `BrowsableAPIRenderer`; schema
+  generation is a separate developer convenience.
 - Query efficiency still matters: serializer depth and access to related
   fields can produce many database queries, so profiling is required. No
   universal performance figure applies.
 
 ## References
 
-- Django REST Framework project documentation; no single source.
+- Django REST Framework authentication documentation (official DRF docs).
+- Django REST Framework browsable API documentation (official DRF docs).
 - Version numbers and release-specific behavior: unknown, not verified.
 
 ## Related Notes
@@ -74,3 +77,4 @@ python.
 ## Review History
 
 - 2026-12-14: Created as a draft from the knowledge template.
+- 2026-12-14: Fixed review findings; added official doc references.

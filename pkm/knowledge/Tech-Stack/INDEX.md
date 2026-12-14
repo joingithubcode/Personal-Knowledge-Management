@@ -13,7 +13,7 @@ Frameworks and libraries used to build applications, their mechanics,
 conventions and trade-offs. Infrastructure tools stay in DevOps.
 
 Notes here follow the repository's atomic note rules and the standards in
-DOCUMENTATION-STANDARDS.md.
+STANDARDS.md.
 
 ## Naming rules
 

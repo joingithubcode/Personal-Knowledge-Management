@@ -42,18 +42,23 @@ exact version-specific behavior is not verified in this note.
 - Middleware forms a chain that processes requests before a view runs and
   responses after it returns.
 - Built-in authentication covers users, sessions, permissions and password
-  handling; the exact defaults are version-dependent and unknown here.
+  handling; defaults vary by release.
 - The automatically generated admin interface is derived from model
   definitions and is intended for internal data management.
 - Using Django's own APIs for queries, templates and forms helps avoid common
   web vulnerabilities such as SQL injection, cross-site scripting and
-  cross-site request forgery; the precise protections are not verified here.
+  cross-site request forgery.
+- CSRF protection combines `CsrfViewMiddleware` with the `csrf_token` template
+  tag, which adds a hidden `csrfmiddlewaretoken` field to POST forms.
+- Template output is auto-escaped by default: every variable tag escapes
+  `<`, `>`, `'`, `"` and `&`.
 - The framework suits projects that benefit from convention and a broad set
   of built-in components; smaller services may carry overhead they do not use.
 
 ## References
 
-- Django project documentation; no single source.
+- Django CSRF protection documentation (official Django docs).
+- Django template language documentation (official Django docs).
 - Version numbers and release-specific behavior: unknown, not verified.
 
 ## Related Notes
@@ -74,3 +79,4 @@ web-development.
 ## Review History
 
 - 2026-12-14: Created as a draft from the knowledge template.
+- 2026-12-14: Fixed review findings; added official doc references.
