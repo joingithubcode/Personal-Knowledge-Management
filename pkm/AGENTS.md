@@ -88,7 +88,7 @@ software project, tool, or vendor, and equally readable by humans and AI.
 
 ## Answering questions
 
-When the user asks any question, before answering:
+When the user asks a question (not when writing notes), before answering:
 - Search pkm/SUMMARY.md for the repository map.
 - Check the relevant category README.md and INDEX.md.
 - Retrieve the full matching note(s), not just a snippet.

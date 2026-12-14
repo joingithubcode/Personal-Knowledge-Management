@@ -1,7 +1,8 @@
 ---
 title: "django-rest-framework-basics"
-status: draft
+status: active
 created: 2026-12-14
+updated: 2026-12-14
 tags:
   - django
   - rest-api
@@ -78,3 +79,4 @@ python.
 
 - 2026-12-14: Created as a draft from the knowledge template.
 - 2026-12-14: Fixed review findings; added official doc references.
+- 2026-12-14: Status changed from draft to active. Reviewed and confirmed by the Architect.
