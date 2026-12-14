@@ -31,6 +31,7 @@ with its note count and a link to that category's own INDEX.md.
 - [Security](knowledge/Security/INDEX.md) — 7 notes
 - [Software-Engineering](knowledge/Software-Engineering/INDEX.md) — 6 notes
 - [System-Design](knowledge/System-Design/INDEX.md) — 9 notes
+- [Tech-Stack](knowledge/Tech-Stack/INDEX.md) — 2 notes
 - [Web-Development](knowledge/Web-Development/INDEX.md) — 11 notes
 
 ## research

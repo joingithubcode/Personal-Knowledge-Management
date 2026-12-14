@@ -34,6 +34,7 @@ here are the refined output of learning: clear, complete, and stable.
 - [Linux](Linux/README.md) — the Linux ecosystem.
 - [System-Design](System-Design/README.md) — designing large systems.
 - [Web-Development](Web-Development/README.md) — building for the web.
+- [Tech-Stack](Tech-Stack/README.md) — application frameworks and libraries.
 - [Mobile-Development](Mobile-Development/README.md) — mobile applications.
 - [Blockchain](Blockchain/README.md) — decentralized systems.
 - [Algorithms](Algorithms/README.md) — algorithms and problem solving.
