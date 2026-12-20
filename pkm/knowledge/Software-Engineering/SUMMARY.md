@@ -4,7 +4,7 @@ Map of the Software-Engineering category in the knowledge section.
 
 ## Current note count
 
-6 notes.
+8 notes.
 
 ## Category map
 

@@ -401,9 +401,10 @@ def print_report():
     for item in violations:
         by_section.setdefault(item[0], []).append(item)
 
-    clean_sections = [s for s in SECTION_ORDER if s not in by_section]
+    # Sections outside SECTION_ORDER (root files such as AGENTS.md) are printed too.
+    extra = sorted(s for s in by_section if s not in SECTION_ORDER)
 
-    for section in SECTION_ORDER:
+    for section in SECTION_ORDER + extra:
         if section not in by_section:
             continue
         print(f"\n## {section}")
@@ -414,7 +415,7 @@ def print_report():
             seen.add((path, rule, message))
             print(f"  FAIL {path} [{rule}] {message}")
 
-    if clean_sections:
+    if not violations:
         print("\n## structure")
         print("  PASS structure checks")
 

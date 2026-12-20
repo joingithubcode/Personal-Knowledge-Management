@@ -58,6 +58,7 @@ Scope: the Related Notes section and any wiki links in note bodies.
 - Wiki links use `[[note-name]]`; the target is the filename without the `.md` extension; write it exactly, links are case-sensitive.
 - Link to existing notes only; a broken link is an error.
 - Internal links only; external URLs are forbidden.
+- Official docs supplied by the Architect may be cited in References by title only.
 - Link when genuinely relevant, not reflexively; prefer one best link over many weak ones.
 - When notes share content, link instead of copying; a shared concept belongs in one note others link to.
 - Create a link where a reader would otherwise search.
