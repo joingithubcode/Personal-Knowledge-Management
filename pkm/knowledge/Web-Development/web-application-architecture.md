@@ -2,12 +2,14 @@
 title: "web-application-architecture"
 status: draft
 created: 2026-08-08
+updated: 2026-12-14
 tags:
   - architecture
   - web-development
   - design
 related:
   - ai-voice-platform-overview
+  - clean-architecture
   - client-server-model
   - frontend-vs-backend
   - monolith-vs-microservices
@@ -54,6 +56,7 @@ how requests flow through the system.
 ## Related Notes
 
 - [[ai-voice-platform-overview]]
+- [[clean-architecture]]
 - [[client-server-model]]
 - [[frontend-vs-backend]]
 - [[monolith-vs-microservices]]
@@ -67,3 +70,4 @@ design.
 
 - 2026-08-08: Created as a draft.
 - 2026-08-08: Added related note links.
+- 2026-12-14: Added related note link.

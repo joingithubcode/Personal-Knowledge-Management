@@ -2,11 +2,13 @@
 title: "design-patterns-overview"
 status: draft
 created: 2026-08-08
+updated: 2026-12-14
 tags:
   - software-engineering
   - design
   - object-oriented
 related:
+  - repository-pattern
   - solid-principles
 ---
 
@@ -48,6 +50,7 @@ design problems, described with names, structure, and trade-offs.
 
 ## Related Notes
 
+- [[repository-pattern]]
 - [[solid-principles]]
 
 ## Tags
@@ -58,3 +61,4 @@ object-oriented.
 ## Review History
 
 - 2026-08-08: Created as a draft.
+- 2026-12-14: Added related note link.

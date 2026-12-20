@@ -50,8 +50,10 @@ DOCUMENTATION-STANDARDS.md.
 
 ## Note registry
 
+- clean-architecture — dependency direction in layered software
 - code-review-basics — reading changes before merge
 - design-patterns-overview — proven design solutions
+- repository-pattern — collection-like access to domain objects
 - solid-principles — five design principles
 - technical-debt — the cost of shortcuts
 - testing-pyramid-basics — balancing test layers
