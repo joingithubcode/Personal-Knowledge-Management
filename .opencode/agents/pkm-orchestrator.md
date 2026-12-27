@@ -8,7 +8,9 @@ permission:
   glob: deny
   grep: deny
   list: deny
-  edit: allow
+  edit:
+    "*": deny
+    "test/*": allow
   webfetch: deny
   task: allow
   question: allow

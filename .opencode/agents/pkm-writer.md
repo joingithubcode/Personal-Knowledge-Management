@@ -7,7 +7,12 @@ permission:
   read: allow
   glob: allow
   grep: allow
-  edit: allow
+  edit:
+    "*": deny
+    "pkm/*": allow
+    "pkm/AGENTS.md": deny
+    "pkm/validation.yaml": deny
+    "pkm/scripts/*": deny
   webfetch: deny
   websearch: deny
   codesearch: deny
